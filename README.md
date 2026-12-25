@@ -173,8 +173,10 @@ Major in Information Systems
 
 ### 📈 Contribution Activity
 
+### 🐍 Contribution Snake
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=badgon71&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF8066&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/badgon71/badgon71/output/github-snake.svg" alt="GitHub Contribution Snake Animation"/>
 </p>
 
 ---
