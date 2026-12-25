@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 48" role="img" aria-label="Computer vision, natural language processing, explainable AI">
+<style>
+text{font: 17px 'Courier New',monospace;fill:#e2f6ff}
+.a,.b,.c{animation:cycle 12s infinite;opacity:0}
+.b{animation-delay:4s}.c{animation-delay:8s}
+@keyframes cycle{0%,33%,100%{opacity:0}3%,30%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.a,.b,.c{animation:none}.a{opacity:1}}
+</style>
+<rect width="760" height="48" rx="8" fill="#09192d"/>
+<text x="18" y="30" style="fill:#5ce3de">~/research $</text>
+<g transform="translate(165,30)">
+<text class="a">computer vision ▍</text>
+<text class="b">natural language processing ▍</text>
+<text class="c">explainable AI ▍</text>
+</g>
+<circle cx="729" cy="24" r="5" fill="#ff9078"/>
+</svg>
