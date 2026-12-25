@@ -171,7 +171,7 @@ Major in Information Systems
   <img width="75%" src="https://streak-stats.demolab.com?user=badgon71&hide_border=true&background=0D1117&ring=00D9FF&fire=FF8066&currStreakLabel=00D9FF&sideLabels=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub Streak"/>
 </p>
 
-### 📈 Contribution Activity
+
 
 ### 🐍 Contribution Snake
 
